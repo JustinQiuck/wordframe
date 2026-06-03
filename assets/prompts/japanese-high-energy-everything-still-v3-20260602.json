@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "style": "japanese-high-energy",
+    "input": "一切都静止",
+    "spirit": "stillness as concentrated power — movement compressed so absolutely it has crystallized into perfect immobility",
+    "material_logic": "墨流し (sumi-nagashi) — ink pressing down on paper",
+    "ratio": "3:4"
+  },
+
+  "composition": {
+    "layout": "four characters centered vertically on washi paper ground. One hair-thin sumi ink line crossing horizontally between 都 and 靜 — the only mark of arrested motion. Vast empty paper above and below.",
+    "negative_space": "60%",
+    "subject_position": "dead center, occupying 12% of frame",
+    "text_zone": "text is the subject. no subtitle. single 静 seal at lower-right corner, 1/30 title size, ink black"
+  },
+
+  "palette": {
+    "ground":   {"hex": "#D4C8B8", "role": "unbleached washi paper", "coverage": "55%"},
+    "primary":  {"hex": "#0C0C0C", "role": "concentrated sumi ink pressing downward from above", "coverage": "25%"},
+    "accent":   {"hex": "#A8A098", "role": "diluted ink wash — ink's faintest trace on paper", "coverage": "12%"},
+    "deepest":  {"hex": "#6B5040", "role": "fallen-leaf brown at the ink's lowest reach", "coverage": "8%"}
+  },
+
+  "texture": {
+    "primary": "handmade washi paper fiber — visible pulp grain, warm, tactile. Ink sits ON the paper surface, not absorbed.",
+    "secondary": null
+  },
+
+  "light": {
+    "type": "ambient daylight on paper",
+    "description": "flat even daylight as if reading paper on an overcast morning. No shadows. No warmth. No direction. Light simply exists — like the stillness itself.",
+    "no_shadow": true
+  },
+
+  "subject": {
+    "type": "abstract",
+    "description": "four characters 一切都靜止 in ultra-bold sans-serif, perfectly centered vertical column. Characters rendered in concentrated sumi ink (#0C0C0C). Top three characters 一切都 slightly lighter (#1A1A1A) — ink hasn't fully pressed down here yet. Bottom two 靜止 in full ink concentration (#0C0C0C). One hair-thin sumi line (#A8A098) crosses horizontally between 都 and 靜 — the only evidence that motion was arrested.",
+    "edge_treatment": "ink-edge — sharp where ink meets paper, but with microscopic fiber-bleed where paper absorbs"
+  },
+
+  "text_layer": {
+    "style": "ultra-bold sans-serif, perfectly uniform weight",
+    "title": {
+      "content": "一切都静止",
+      "arrangement": "vertical-single-column, mathematically equal spacing",
+      "font": "ultra-bold sans-serif, zero calligraphic variation, cast not drawn",
+      "size": "45% visual weight, 12% frame area",
+      "color": "一切都 #1A1A1A → 靜止 #0C0C0C",
+      "position": "dead center",
+      "direction": "vertical"
+    },
+    "subtitle": null,
+    "seal": {
+      "enabled": true,
+      "content": "靜",
+      "position": "lower-right corner",
+      "color": "#1A1A1A",
+      "size": "1/30 of title"
+    },
+    "layout_notes": "austere. four characters on paper. one line. one seal. nothing else."
+  },
+
+  "negative": [
+    "dark background — this poster has a LIGHT washi paper ground",
+    "cinnabar red, crimson, any red",
+    "texture, grain, noise — surface is clean washi paper",
+    "cracks, fractures, stress lines except the single sumi line",
+    "character deformation",
+    "warm light, colored light, directional light",
+    "figurative illustration, narrative scene",
+    "anime, 3D render, plastic, oversaturated, neon",
+    "subtitle text"
+  ],
+
+  "style_anchor": "Japanese sumi ink on washi paper, sundome held-back force, stillness as concentrated power, Noh mask immobility, minimalist Japanese calligraphy poster"
+}

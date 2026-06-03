@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "style": "constructivist",
+    "input": "海风列车",
+    "spirit": "a train not as a romantic journey but as industrial force — steel cutting through wind, production moving forward, the railway as a weapon of progress. The sea wind is the obstacle that the machine overcomes. The poster is a call to forward motion — every diagonal line points to the future, every red triangle is an arrow of industrial will. This is not art, this is a production directive: the train must move, the track must be laid, the sea wind will not stop progress.",
+    "material_logic": "mobilization — white field with red diagonal cutting force",
+    "platform": "极简概念海报",
+    "ratio": "3:4",
+    "poster_type": "pure"
+  },
+
+  "composition": {
+    "layout": "The frame is a mobilization poster — newsprint white (#F0EDE8) background. A massive revolutionary red (#C82828) diagonal triangle cuts from the lower-left corner upward to the upper-right area, occupying roughly 40% of the frame. The triangle's hypotenuse is a sharp diagonal slash running from lower-left to upper-right — this IS the forward motion, the train's trajectory, the direction of progress. The red triangle is solid, flat, zero gradient — a geometric weapon. Along the hypotenuse of the triangle, the four characters 海风列车 are placed, reading from lower-left to upper-right, following the diagonal axis. The characters are enormous bold sans-serif in printing ink black (#1A1A1A) — so large they are cropped by the frame edges, acting as structural color blocks, not text placed on an image. The characters sit ON the boundary between red and white — half in the red triangle, half in the white space, as if the text itself is the moment of transition between the old (white) and the new (red). In the upper-left white zone: a small black geometric circle — a clock, a wheel, or a production target marker. In the lower-right white zone: a thin black diagonal line parallel to the hypotenuse, suggesting speed and continuation.",
+    "negative_space": "there is no 'breathing space' — the white areas are organized fields, not empty. The white in the upper-right is the space ahead of the train (the future to be conquered). The white in the lower-left (minimal) is where the train has already passed (the conquered past). All space is directed by the diagonal axis.",
+    "subject_position": "the red diagonal triangle occupies the lower-left to upper-center area. The text runs along its hypotenuse, the structural dividing line of the entire composition.",
+    "text_zone": "the four characters are placed diagonally along the triangle's hypotenuse, reading lower-left to upper-right. Each character is enormous — cropped by frame edges — acting as a structural element, not decoration."
+  },
+
+  "palette": {
+    "ground": {
+      "hex": "#F0EDE8",
+      "role": "newsprint white — cheap paper for urgent mobilization, the surface of a poster plastered on a factory wall",
+      "coverage": "50%"
+    },
+    "primary": {
+      "hex": "#C82828",
+      "role": "revolutionary red — the diagonal triangle, the force of forward motion, industrial energy made geometric",
+      "coverage": "35%"
+    },
+    "accent": {
+      "hex": "#1A1A1A",
+      "role": "printing ink black — the text as color blocks, the geometric markers, the structural frame",
+      "coverage": "15%"
+    },
+    "deepest": {
+      "hex": "#1A1A1A",
+      "role": "same ink black for deepest elements",
+      "coverage": "included in accent"
+    }
+  },
+
+  "texture": {
+    "primary": "flat printing ink on cheap paper — the red and black are solid, flat, matte. No texture variation, no grain, no paper fiber visible. The surface is pure flat printing — ink meeting paper with zero mediation. Every edge is razor-sharp.",
+    "secondary": null
+  },
+
+  "light": {
+    "type": "ink matte — no light",
+    "description": "there is no light source and no shadows. This is ink on paper — the red is red because it is red ink, not because it is illuminated. The black is black because it is black ink. Light is irrelevant to printing. The surface is completely flat and matte — no reflections, no highlights, no depth.",
+    "no_shadow": "true",
+    "no_glow": "true",
+    "no_volume_light": "true"
+  },
+
+  "subject": {
+    "type": "geometric",
+    "description": "A massive red diagonal triangle — the primary geometric form — cutting from the lower-left corner to the upper-right area. The triangle represents forward motion, industrial force, the direction of progress. Its hypotenuse is the most important line in the composition — a sharp, decisive diagonal slash. The triangle is solid revolutionary red (#C82828), zero gradient, zero texture, flat ink. Along the hypotenuse, a thin black line (1px visual weight) traces the exact edge — a structural reinforcement. In the upper-left white zone, a single perfect black circle (small, approximately 3% of frame area) — a production marker, a clock face, a wheel. In the lower-right white zone, a thin black diagonal line parallel to the hypotenuse, approximately 60% of the frame width — speed, continuation, the track extending forward.",
+    "edge_treatment": "razor-sharp hard edges on every element — the triangle, the text, the circle, the line. Zero softness, zero blending, zero organic quality.",
+    "geometry_system": {
+      "primary_shapes": "one large diagonal triangle (red) + one small circle (black) + one parallel diagonal line (black)",
+      "dynamic_axis": "strong diagonal from lower-left to upper-right — every element follows or references this axis",
+      "propaganda_elements": "production circle marker (upper-left), speed/continuation line (lower-right)"
+    }
+  },
+
+  "text_layer": {
+    "style": "enormous bold sans-serif — each character is a geometric color block in printing ink black, not text placed on a surface but structural elements that ARE the surface",
+    "title": {
+      "content": "海风列车",
+      "arrangement": "diagonal single row, 4 characters following the hypotenuse from lower-left to upper-right",
+      "font": "enormous bold sans-serif — the heaviest possible stroke weight, zero calligraphic variation, each character a solid geometric shape. The font is so heavy and so large that characters are partially cropped by the frame edges — they cannot be contained, they overflow, like industrial production exceeding its targets.",
+      "size": "each character approximately 15% of frame height, the diagonal row spans 80% of the frame diagonal",
+      "color": "#1A1A1A (printing ink black)",
+      "position": "placed along the hypotenuse of the red triangle, characters straddling the red-white boundary — half in red, half in white. The first character 海 sits at the lower-left where the triangle begins, the last character 车 sits near the upper-right where the triangle reaches its peak.",
+      "direction": "diagonal (lower-left to upper-right)",
+      "spacing_note": "characters are spaced along the diagonal with equal intervals, like production milestones on a timeline — each one a station on the route to the future"
+    },
+    "subtitle": {
+      "content": "FORWARD",
+      "font": "bold condensed sans-serif, tight letter-spacing, uppercase",
+      "size": "approximately 1/12 of title character height",
+      "color": "#C82828",
+      "position": "lower-right white zone, below the parallel diagonal line, rotated to follow the diagonal axis"
+    },
+    "seal": {
+      "enabled": true,
+      "content": "1936",
+      "position": "upper-left white zone, inside the black circle",
+      "color": "#F0EDE8 (newsprint white, reversed out of the black circle)",
+      "size": "tiny, approximately 1/20 of title character height"
+    },
+    "layout_notes": "The four characters march diagonally across the frame along the red-white boundary — 海 at the base (where the journey begins, where sea meets land), 风列车 ascending toward the peak. Each character straddles the boundary between red and white — half in the old world, half in the new. The characters are so large they cannot be contained by the frame — they are cropped, overflowing, like a production quota that has been exceeded. The text IS the composition — not decoration on a picture, but structural elements that define the geometry. The diagonal axis governs everything: the text direction, the triangle direction, the speed line, even the subtitle 'FORWARD' rotated to follow. The circle with '1936' in the upper-left is the only stable, non-diagonal element — a fixed point in a composition of pure motion, like a date stamp proving this moment in history happened."
+  },
+
+  "negative": [
+    "any color besides red (#C82828), black (#1A1A1A), and white (#F0EDE8) — no blue, no green, no yellow, no grey",
+    "any curves except the single small black circle — all other elements must be straight-edged geometry",
+    "any gradients, soft edges, or blending between colors — every edge is razor-sharp",
+    "any recognizable train — no carriages, no locomotive, no railway tracks",
+    "any ocean, sea, water, waves, beach — the sea is implied by the word, not depicted",
+    "any wind visualization — no flowing lines, no organic movement",
+    "any human figure or silhouette",
+    "any photography, 3D rendering, or illustration",
+    "any vintage distressed texture or retro filter — this is freshly printed",
+    "any centered or symmetrical composition — the diagonal must dominate",
+    "any warm, cozy, or literary aesthetic",
+    "any decorative elements — every shape has structural purpose"
+  ],
+
+  "style_anchor": "Constructivist mobilization poster — massive red diagonal triangle cutting across newsprint white, enormous black text marching along the diagonal axis as geometric color blocks, hard-edge geometry, zero decoration, pure forward motion, Soviet avant-garde graphic design tradition (Rodchenko, Lissitzky), freshly printed ink on cheap paper."
+}

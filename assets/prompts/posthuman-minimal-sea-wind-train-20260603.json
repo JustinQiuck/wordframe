@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "style": "posthuman-minimal",
+    "input": "海风列车",
+    "spirit": "a train moving through sea wind — but seen through a cold storage archive, as decaying data. The journey is recorded on magnetic tape, slowly degrading. The sea wind is the noise in the signal, the salt that corrodes the oxide. The train is a signal point on a track-line, almost gone. The poster captures the moment when the recording of a journey becomes indistinguishable from its forgetting.",
+    "material_logic": "tape — cold storage degrading archive",
+    "platform": "极简概念海报",
+    "ratio": "3:4",
+    "poster_type": "pure"
+  },
+
+  "composition": {
+    "layout": "Imagine a reel of magnetic tape in a cold storage vault, slowly degrading over decades. The frame is almost entirely deep charcoal black — the darkness of a cold archive where data sleeps. Near the bottom third of the frame, a single extremely thin horizontal line crosses the entire width — this is the railway track, recorded as a magnetic signal. On this line, slightly left of center, there is one tiny bright point — the train, reduced to a signal blip, a moment of data in an otherwise empty recording. The line shows degradation — tiny gaps and dropouts where the magnetic oxide has worn away, as if the recording of this journey is slowly being forgotten by the storage medium. Above this line: vast empty darkness. Below this line: vast empty darkness. The four characters 海风列车 are placed in the upper half of the frame, arranged horizontally, massive in scale, dominating the visual field. The text strokes show the faintest tape-oxide texture at their edges — signal degradation made visible.",
+    "negative_space": "the empty black above and below the track-line is not peaceful silence — it is the void of a cold storage archive, the space where data has already been forgotten or was never recorded. This is the darkness between recorded signals on a magnetic tape — full of potential recordings that never happened.",
+    "subject_position": "the track-line runs horizontally at the lower third of the frame. The train-signal is a single tiny point on this line, slightly left of center — barely there, already fading.",
+    "text_zone": "the four characters 海风列车 are placed in the upper-center area, arranged horizontally in a single row, occupying roughly 60% of the frame width and 25% of the frame height. They float in the archive darkness above the track-line."
+  },
+
+  "palette": {
+    "ground": {
+      "hex": "#1A1A1A",
+      "role": "deep charcoal — the cold storage vault where forgotten data sleeps in darkness",
+      "coverage": "70%"
+    },
+    "primary": {
+      "hex": "#7A6A58",
+      "role": "tape oxide brown — the color of magnetic signal on degrading tape, the text and the track-line",
+      "coverage": "18%"
+    },
+    "accent": {
+      "hex": "#9A9A9A",
+      "role": "solder silver — the single bright signal point where the train still exists in the recording",
+      "coverage": "3%"
+    },
+    "deepest": {
+      "hex": "#8A7A78",
+      "role": "ash warm grey — the faintest warmth in the signal, as if the recording remembers the sea wind's temperature",
+      "coverage": "9%"
+    }
+  },
+
+  "texture": {
+    "primary": "magnetic tape oxide degradation — visible as tiny horizontal gaps and dropouts along the track-line and at the edges of text strokes. The texture is not noise or grain but the specific quality of magnetic signal failing — thin horizontal breaks in otherwise continuous lines, as if the recording medium is losing data. Concentrated along the bottom edge of the track-line and at the terminal strokes of the characters.",
+    "secondary": "cold storage darkness — the vast black areas have zero texture, zero grain. They are the flat, depthless void of an archive that has never been accessed."
+  },
+
+  "light": {
+    "type": "no light — cold storage darkness with one faint signal glow",
+    "description": "there is no light source in this poster. The darkness of cold storage absorbs all light. The only brightness comes from the single signal point on the track-line — a faint phosphorescent glow, as if the data is still barely alive, still being read by a machine no one is monitoring. The text strokes catch this faint signal-light at their degraded edges.",
+    "no_glow": "false — the single signal point has a faint cold glow, but everything else is absolutely dark",
+    "no_shadow": "true",
+    "no_volume_light": "true"
+  },
+
+  "subject": {
+    "type": "abstract",
+    "description": "Two elements compose the subject: (1) A single extremely thin horizontal line crossing the full width of the frame at the lower third — this is the railway track, rendered as a magnetic tape signal trace in tape oxide brown (#7A6A58). The line shows degradation — tiny horizontal gaps and dropouts where the oxide has worn away, as if the recording is decaying. (2) On this line, slightly left of center, one tiny point of solder silver (#9A9A9A) — the train reduced to its absolute minimum: a signal blip on a recording, a moment of data that is already fading. There is no train shape, no carriages, no windows, no passengers. Just a point on a line in the dark.",
+    "edge_treatment": "the track-line has degraded edges — tiny horizontal breaks and oxide dropout gaps, as if the magnetic signal is failing. The signal point has the softest possible edge — a faint cold glow, barely distinguishable from the surrounding darkness.",
+    "erosion_system": {
+      "type": "magnetic_signal_dropout",
+      "coverage": "signal degradation visible on approximately 15% of the track-line length and at the terminal strokes of text characters",
+      "direction": "horizontal dropout gaps — the signal breaks along the direction of tape travel",
+      "density": "sparse — individual gaps of 2-5 pixels, separated by intact signal, not uniform noise"
+    }
+  },
+
+  "text_layer": {
+    "style": "bold modern sans-serif with cold storage authority — the font of a cataloging system, not human expression",
+    "title": {
+      "content": "海风列车",
+      "arrangement": "horizontal-single-row, four characters left to right",
+      "font": "bold geometric sans-serif — heavy, structural, machine-catalogued. The strokes have the uniformity of a barcode, not the variation of handwriting. Weight is heavy but not aggressive — it is the weight of data that has been archived.",
+      "size": "each character occupies approximately 6% of frame height, the row spans 60% of frame width",
+      "color": "#7A6A58 (tape oxide brown) — the color of recorded data on magnetic tape",
+      "position": "upper-center, positioned above the track-line with generous dark space above and below",
+      "direction": "horizontal",
+      "erosion_note": "the terminal strokes of 海 and 车 show faint horizontal dropout gaps — signal degradation at the beginning and end of the recording. 风 and 列 are slightly clearer, as if the signal stabilized briefly in the middle of the tape."
+    },
+    "subtitle": {
+      "content": "SIGNAL DEGRADING",
+      "font": "ultra-thin monospace, wide letter-spacing",
+      "size": "approximately 1/20 of title character height",
+      "color": "#8A7A78",
+      "position": "lower-right corner, below the track-line, at the edge of the cold storage void"
+    },
+    "seal": {
+      "enabled": true,
+      "content": "ARCHIVE",
+      "position": "upper-right corner",
+      "color": "#7A6A58",
+      "size": "approximately 1/25 of title character height"
+    },
+    "layout_notes": "The four characters 海风列车 sit in the archive darkness like a catalog entry — horizontal, evenly spaced, mechanically precise. Below them, the thin track-line is the only other mark in the vast blackness — a recording of a journey that may or may not have happened. The text is above the track, looking down on it like an archivist reading a degraded tape log. The degradation in the text strokes echoes the degradation on the track-line — the recording is failing at both the catalog entry and the signal trace. The subtitle 'SIGNAL DEGRADING' sits at the very edge of the frame, small and clinical, like a system status warning that no one is reading. The ARCHIVE seal marks this as a stored record, not a lived experience."
+  },
+
+  "negative": [
+    "any recognizable train shape — no carriages, no windows, no wheels, no locomotive",
+    "any ocean, sea, water, waves, beach — the sea exists only as signal noise, not as visual",
+    "any wind visualization — no flowing lines, no movement trails, no particles",
+    "any human figure, face, body, or silhouette",
+    "any landscape, horizon, sky, clouds",
+    "cyberpunk neon, glowing circuits, holographic effects",
+    "bright colors, high saturation, warm tones",
+    "3D rendering, photography, illustration, painting",
+    "grainy texture across the entire frame — degradation is ONLY on the track-line and text edges",
+    "any figurative or representational imagery",
+    "cute, warm, friendly, or nostalgic aesthetic",
+    "bright red, blue, green, or any saturated color"
+  ],
+
+  "style_anchor": "Cold storage archive poster — a degrading magnetic tape recording of a sea-wind train journey, deep charcoal darkness with a thin oxide-brown track-line carrying a fading signal point, massive catalog-text in tape-oxide brown, signal dropout texture on text strokes and track-line, posthuman dark-field minimal graphic design."
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "style": "editorial-publishing",
+    "input": "海风列车",
+    "spirit": "a train journey through sea wind, but as a published poem — printed on warm ivory paper with the physical weight of letterpress ink pressed into fiber. The journey is not experienced but published. The sea wind is not felt but read. Every element carries the dignity of being taken seriously by a small European press. The typography IS the journey — each character a station stop, the thin line below the track that carries the reader forward.",
+    "material_logic": "letterpress — warm ivory paper with ink pressed into fiber",
+    "platform": "极简概念海报",
+    "ratio": "3:4",
+    "poster_type": "pure"
+  },
+
+  "composition": {
+    "layout": "Imagine the title page of a poetry collection published by a small European press in the 1960s — warm ivory uncoated paper with visible fiber texture. The four characters 海风列车 are placed in the upper-center area, arranged horizontally in a single row, enormous in scale. The characters are printed by letterpress — you can sense where the ink has been pressed deep into the paper, leaving a physical impression. Below the characters, at the vertical midpoint of the page, a single extremely thin line in diluted ink grey crosses the frame horizontally — this is simultaneously a typographic baseline, a railway track, and the horizon where land meets sea. On the right side, this line curves very slightly upward and then fades to nothing — as if the train has just passed and the track curves away beyond the page edge. The rest of the page is generous warm ivory space — the breathing room of well-designed book margins.",
+    "negative_space": "the warm ivory space above and below the text is 'considered void' — deliberately preserved emptiness with structural purpose. This is not empty space but the margin around a poem, the silence between stanzas, the pause between stations. The space breathes.",
+    "subject_position": "the thin ink-grey line runs horizontally at the vertical center of the page, crossing the full width. It is the quietest element but structurally essential — the track on which everything rests.",
+    "text_zone": "the four characters occupy the upper 40% of the frame, centered horizontally, spanning approximately 65% of the page width. They float in the warm ivory margin above the track-line."
+  },
+
+  "palette": {
+    "ground": {
+      "hex": "#F5F0E8",
+      "role": "warm ivory uncoated book paper — the surface of a literary publication, tactile and inviting",
+      "coverage": "70%"
+    },
+    "primary": {
+      "hex": "#2A2420",
+      "role": "letterpress ink black — pressed deep into paper fiber with physical weight and warmth",
+      "coverage": "20%"
+    },
+    "accent": {
+      "hex": "#8A8480",
+      "role": "diluted ink grey — the faintest trace of ink on paper, the track-line, the breath between words",
+      "coverage": "7%"
+    },
+    "deepest": {
+      "hex": "#B83030",
+      "role": "seal red — the publisher's mark, the only color accent, the proof that this was published",
+      "coverage": "3%"
+    }
+  },
+
+  "texture": {
+    "primary": "letterpress impression — the text characters show the physical depth of ink pressed into uncoated paper fiber. The ink has slight irregularity at stroke edges where the paper absorbed it unevenly — this was pressed by machine but the paper responded organically. The warm ivory ground has visible paper fiber texture — not smooth, not rough, but the tactile grain of quality book paper.",
+    "secondary": null
+  },
+
+  "light": {
+    "type": "paper diffused ambient — reading light",
+    "description": "flat, soft, non-directional light as if the page is lying on a desk near a window on an overcast morning. No shadows, no highlights, no warmth from a light source — the warmth comes from the paper itself, not from illumination. The light simply allows the ink and paper to exist in their natural relationship.",
+    "no_shadow": "true",
+    "no_glow": "true"
+  },
+
+  "subject": {
+    "type": "abstract",
+    "description": "A single extremely thin horizontal line in diluted ink grey (#8A8480) crossing the full width of the page at the vertical center. The line has the quality of a letterpress rule — pressed into the paper, barely visible, structurally essential. On the right side, approximately 80% across the page, the line curves very slightly upward (barely 2-3 degrees) and then fades to nothing over the final 15% of the page width — as if the track curves away and the train disappears beyond the edge of the published page. The line is the quietest element on the page but everything else rests on it — the text above it, the seal below it, the margins around it.",
+    "edge_treatment": "letterpress impression edge — sharp where ink meets paper, but with the faintest fiber-bleed where the paper has absorbed the ink into its structure. The right end of the line softens and dissolves rather than ending abruptly.",
+    "container_system": {
+      "mechanism": "contain",
+      "description": "the text characters sit above the track-line like passengers on a train — contained by the line, carried forward by it. The margins of the page frame everything — generous top margin, moderate bottom margin, equal side margins. The page itself is the container, like the cover of the book this journey was published in.",
+      "integration": "text and line share the same ink quality — they are printed in the same press run, part of the same publication event"
+    }
+  },
+
+  "text_layer": {
+    "style": "bold serif with literary gravity — the font of a poetry collection title, not an advertisement",
+    "title": {
+      "content": "海风列车",
+      "arrangement": "horizontal-single-row, four characters left to right with generous tracking",
+      "font": "bold serif — heavy stroke weight with the warmth of traditional printing. Not geometric, not cold — each stroke has the subtle irregularity of metal type meeting paper. The font has the authority of a library shelf, the warmth of a book someone has already loved.",
+      "size": "each character approximately 8% of frame height, the row spans 65% of frame width",
+      "color": "#2A2420 (letterpress ink black)",
+      "position": "upper-center, positioned above the track-line with generous warm ivory margin above",
+      "direction": "horizontal",
+      "container_note": "the characters sit in the warm ivory space like a poem title on a title page — centered, unhurried, given room to breathe. The generous letter-spacing suggests distance — the space between stations, the space between sea and wind."
+    },
+    "subtitle": {
+      "content": "UN POÈME",
+      "font": "ultra-thin modern serif, wide letter-spacing (+0.15em)",
+      "size": "approximately 1/18 of title character height",
+      "color": "#8A8480",
+      "position": "lower-left corner, below the track-line, at the margin level"
+    },
+    "seal": {
+      "enabled": true,
+      "content": "诗",
+      "position": "lower-right corner, below the track-line",
+      "color": "#B83030",
+      "size": "approximately 1/15 of title character height"
+    },
+    "layout_notes": "The page layout follows classical book typography — generous top margin (the sky above the journey), moderate bottom margin (the ground beneath the tracks), equal side margins framing the composition like the edges of an open book. The four characters 海风列车 float in the upper portion like a title pressed into a title page. Below them, the thin track-line is the only structural mark — the baseline that carries the text and the track that carries the train. The line's gentle fade on the right suggests the journey continues beyond the page, beyond the publication. The red seal 诗 in the lower-right is the publisher's mark — proof that this journey was worth printing. The subtitle 'UN POÈME' sits small and quiet in the lower-left, in the same diluted ink grey as the track-line, like a colophon noting the genre."
+  },
+
+  "negative": [
+    "any dark or black background — this poster lives on warm ivory paper, never dark",
+    "any recognizable train — no carriages, no locomotive, no railway imagery",
+    "any ocean, sea, water, waves, beach — the sea is implied by the word, not depicted",
+    "any wind visualization — no flowing lines, no movement trails",
+    "any human figure, face, silhouette",
+    "any photographic or 3D rendering quality",
+    "digital screen effects, code, glowing elements, neon",
+    "gradients, soft blurs, or lens effects",
+    "cute illustration or whimsical style",
+    "multiple competing colors — only ivory, ink black, grey, and one red seal",
+    "cluttered or dense layout — Editorial breathes",
+    "any tech, cyberpunk, or futuristic aesthetic"
+  ],
+
+  "style_anchor": "European literary publishing poster — a poetry title page on warm ivory uncoated paper, letterpress ink pressed into fiber, a thin ink-grey track-line crossing the page like a railway horizon, generous book margins, one red publisher seal, the quiet dignity of being published by a small press that cares about every impression."
+}

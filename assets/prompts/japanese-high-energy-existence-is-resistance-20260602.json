@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "style": "japanese-high-energy v1.2",
+    "input": "生存即抵抗",
+    "spirit": "to exist is to resist — a manifesto that declares survival itself as the sword. The quietest act (enduring) equated with the most violent (fighting back). A standing figure under crushing weight, reduced to 2-3 geometric lines, still upright. The chrysanthemum endures; that endurance IS the blade. The figure does not move, does not strike — it simply refuses to fall, and that refusal is the eruption.",
+    "platform": "极简概念海报",
+    "ratio": "3:4",
+    "poster_type": "pure"
+  },
+  "composition": {
+    "layout": "a vertical field of absolute ink-black. Center-frame: four characters 生 存 即 抵 抗 arranged in a single vertical column, occupying the central 50% of the frame height. Behind and through the characters, a standing warrior figure reduced to its geometric minimum — one vertical line (spine/posture), one diagonal line from upper-right to center (a katana angle — not a drawn sword, but the memory of one), and one short horizontal line at the base (ground/stance). The figure is rendered in muted dark crimson, same as the lower characters, and is partially obscured by the text — the text is in front, the figure behind. The figure's vertical 'spine' line aligns with the vertical column of text, as if the text is the figure's backbone. The katana-diagonal crosses through the character 即 (the pivotal character) at a steep angle. At the intersection of the katana-diagonal and 即, a single cold steel-grey stress crack branches into 2 sub-cracks (≤12px each). The figure is under extreme vertical compression — suggested not by any weight drawn above it, but by the slight inward bowing (≤2°) of the vertical spine-line and the compressed, almost crushed letter-spacing of the four characters.",
+    "negative_space": "35% — ink-black void above and below the text column. Above the text: the vacuum of pre-existence (before survival begins). Below the text: the vacuum of what remains after resistance. Neither space breathes; both press inward.",
+    "subject_position": "the warrior-figure trace occupies the central vertical axis of the frame, its spine-line running from top-margin to bottom-margin through the text column. The text column itself occupies the central 50% height and 25% width.",
+    "text_zone": "vertical single column, center-frame, characters stacked with compressed spacing (tighter than normal, suggesting external pressure squeezing the words together)"
+  },
+  "palette": {
+    "ground": {
+      "hex": "#0D0D0D",
+      "role": "ink-black void — the void that survival fills and resistance pushes against",
+      "coverage": "60%"
+    },
+    "primary": {
+      "hex": "#8A1820",
+      "role": "muted dark crimson — the warrior figure trace, the lower two characters (抵 抗), and the area of maximum energy. The color of pressure made visible",
+      "coverage": "22%"
+    },
+    "accent": {
+      "hex": "#5B6B7D",
+      "role": "cold steel-grey — the crack lines, the upper character (生), and the katana-diagonal. Matte, hard, non-luminous",
+      "coverage": "12%"
+    },
+    "deepest": {
+      "hex": "#3A2520",
+      "role": "transition dark — 存 and 即, the zone where survival becomes resistance, where cold grey warms into dark crimson",
+      "coverage": "6%"
+    }
+  },
+  "texture": {
+    "primary": "silk-screen printing grain — concentrated on the warrior figure trace and the lower two characters (抵 抗), density increasing downward (from 6% on 生 to 16% on 抗). The grain is the microscopic evidence of sustained pressure over time — the figure has been standing here so long that the pressure has left physical traces on its surface. No grain on the ink-black ground.",
+    "secondary": "lacquer-smooth ink-black ground — the void is textureless. Smooth, depthless, absorbing."
+  },
+  "light": {
+    "type": "flat iron-grey ambient with cold vertical highlight",
+    "description": "flat ambient across the entire surface — no warmth, no direction. A single cold highlight runs vertically down the center of the composition, aligned with the figure's spine-line, catching the edge of each character and the figure's contour. This light reveals structure but does not comfort. It is the light of observation — something is watching this figure stand.",
+    "no_glow": "true — nothing in this frame emits light. The figure does not glow. The text does not shine. The crack is matte."
+  },
+  "subject": {
+    "type": "abstract_figure_symbol",
+    "description": "A standing warrior figure reduced to absolute geometric minimum — NOT a drawn person but the memory of a posture: (1) one vertical line running from upper frame to lower frame — the spine of someone standing perfectly upright under impossible weight. This line is rendered in muted dark crimson and aligns exactly with the vertical text column, as if the four characters ARE the figure's backbone. (2) one steep diagonal line crossing from the upper-right through the character 即 — the angle of a katana at rest, not drawn but remembered. This line is rendered in cold steel-grey, the same color as the crack it generates. (3) one short horizontal line at the figure's base — the ground, the stance, the point where resistance meets the earth. Muted dark crimson. Total: 3 geometric primitives. No head, no hands, no feet, no body. Just the geometry of refusing to kneel.",
+    "edge_treatment": "all lines are razor-sharp and decisive — every element is a structural choice, nothing organic. The figure-lines cut through the composition like the strokes of a calligrapher who has spent a lifetime learning to draw one perfect vertical.",
+    "posture_system": {
+      "type": "warrior_stance_trace",
+      "primitives": "3 — vertical spine-line + diagonal katana-angle + horizontal ground-line",
+      "spine_line": "vertical, muted dark crimson #8A1820, running full height through text column. Slight inward bow (≤2°) suggesting compression from above. Width 2-3px visual equivalent — thinner than text strokes, clearly a trace rather than a drawn object",
+      "katana_diagonal": "steep diagonal (75-80° from horizontal), cold steel-grey #5B6B7D, crossing from upper-right through the character 即. Where it crosses 即, a primary stress crack originates — the point where 'to exist' becomes 'to resist' is also where the structure begins to fracture",
+      "ground_line": "short horizontal at the base of the spine-line, muted dark crimson, suggesting stance and groundedness"
+    },
+    "crack_system": {
+      "origin": "the intersection of the katana-diagonal and the character 即 — the pivot point where survival becomes resistance",
+      "primary_crack": "one cold steel-grey #5B6B7D stress fracture, matte and non-luminous, branching into 2 sub-cracks from 即: one extending upper-left (≤14px), one extending lower-right through 抵 (≤12px). Width ≤1px. The crack follows the angle of the katana-diagonal — as if the memory of the blade is what's breaking the structure open",
+      "sub_cracks": "1 micro-crack (≤6px) on 抗 from a stroke intersection, cold steel-grey, pointing toward 即"
+    },
+    "area": "the figure-trace occupies the full height of the frame but only 8-10% width (the lines are extremely thin)",
+    "geometric_reduction": "3 primitives — vertical line + diagonal line + horizontal line"
+  },
+  "text_layer": {
+    "style": "bold geometric sans-serif with structural weight — strokes are load-bearing, not decorative",
+    "title": {
+      "content": "生存即抵抗",
+      "arrangement": "vertical single column, 4 characters descending",
+      "font": "bold geometric sans-serif — heavy stroke weight suggesting structural load-bearing capacity. Letter-spacing compressed (tighter than normal) to suggest external pressure squeezing the words together. Characters are dense, solid, refusing to spread out — they huddle under pressure like the figure they describe",
+      "size": "each character 10-12% of frame height",
+      "energy_gradient": {
+        "生": {"color": "#5B6B7D", "note": "cold steel-grey — existence begins in the cold, before it becomes anything"},
+        "存": {"color": "#4A3530", "note": "transition — existence warming toward endurance, cold grey taking on dark crimson undertone"},
+        "即": {"color": "#6A2018", "note": "the pivot — where survival becomes resistance. Dark crimson with cold crack running through it. The hottest point of structural stress"},
+        "抵": {"color": "#8A1820", "note": "muted dark crimson — active resistance, the figure's stance made word"},
+        "抗": {"color": "#A02028", "note": "deepest crimson, densest grain (16%), 1 micro-crack from stroke intersection. The final form of resistance"}
+      },
+      "position": "center-frame, vertical column aligned with the figure's spine-line. The text IS the figure's backbone",
+      "direction": "vertical top-to-bottom",
+      "spacing_note": "character spacing compressed by approximately 15% from normal — the pressure of the void above is pushing the characters closer together"
+    },
+    "subtitle": {
+      "content": "TO EXIST IS TO RESIST",
+      "font": "ultra-thin modern sans-serif, wide letter-spacing (+0.1em)",
+      "size": "1/16 of title character height",
+      "color": "#5B6B7D",
+      "position": "bottom-left corner, at the same level as the figure's ground-line, as if the words are resting on the same ground"
+    },
+    "layout_notes": "Four characters descend through the figure's spine like vertebrae — 生 in cold grey (existence before it means anything), 存 warming toward crimson (survival acquiring weight), 即 as the pivot with the crack running through it (the moment survival becomes resistance), 抵 and 抗 in full muted crimson (active resistance, the figure's stance made concrete). The compressed spacing makes the characters look like they're standing shoulder-to-shoulder under pressure — a visual echo of the warrior figure's upright refusal. The figure-trace behind the text is barely visible — just thin lines suggesting 'someone stood here, and is still standing'. The subtitle sits at ground level, small and horizontal against the vertical everything else — the only horizontal text, anchoring the composition like the figure's ground-line."
+  },
+  "negative": [
+    "representational figure", "realistic person", "human body", "face", "head", "hands", "feet", "clothing", "armor", "helmet",
+    "drawn sword", "weapon illustration", "katana blade", "samurai illustration", "warrior character",
+    "complete Noh mask", "ukiyo-e style", "manga", "anime", "floating figure",
+    "torii gate", "Mt. Fuji", "cherry blossoms scattered", "wave pattern", "multiple Japanese motifs",
+    "explosion", "fire", "flame", "particles", "speed lines", "light burst", "energy release",
+    "any red brighter than #B03030", "bright red", "vermilion", "neon", "fluorescent",
+    "pure white #FFFFFF", "bright highlights", "glowing elements", "luminous cracks",
+    "red outline", "red glow", "neon edge around text",
+    "burn marks", "scorching", "torn paper", "grunge", "distressed texture",
+    "warm light", "dramatic lighting", "sunlight", "golden hour",
+    "grey ground", "beige ground", "warm background",
+    "3D render", "photography", "depth of field", "lens flare",
+    "illustration", "painting", "watercolor", "ink wash figure",
+    "noise outside figure and text area", "uniform grain across entire frame",
+    "text floating independently from figure", "decorative elements", "ornamental borders"
+  ],
+  "style_anchor": "Japanese warrior ethics meets structural compression — a standing figure reduced to 3 geometric lines (spine, katana-angle, ground) under crushing vertical weight, text as the figure's backbone, compressed spacing, muted dark crimson on ink-black, cold steel-grey crack at the pivot point where survival becomes resistance."
+}

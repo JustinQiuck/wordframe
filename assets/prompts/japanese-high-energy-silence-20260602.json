@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "style": "japanese-high-energy",
+    "input": "SILENCE",
+    "spirit": "sundome — silence as held-back force, not absence of sound but sound compressed beyond the threshold of hearing",
+    "material_logic": "藍染 (ai-zome) — 30+ indigo dye layers accumulating depth",
+    "ratio": "3:4"
+  },
+
+  "composition": {
+    "layout": "single word SILENCE in massive ultra-bold letters, centered, occupying 40% of frame height. Letters float in deep indigo blue — not on the surface but submerged, as if seen through meters of water. One thin vertical line of cinnabar red to the right of the word, like a torii gate pillar marking a sacred boundary. Vast indigo void above and below.",
+    "negative_space": "50%",
+    "subject_position": "center, occupying 35-40% of frame",
+    "text_zone": "text is the subject. no subtitle"
+  },
+
+  "palette": {
+    "ground":   {"hex": "#1B3A4B", "role": "deep indigo blue — 30+ dye dips", "coverage": "60%"},
+    "primary":  {"hex": "#264653", "role": "iron-mordanted indigo, colder layer beneath", "coverage": "25%"},
+    "accent":   {"hex": "#8A1820", "role": "cinnabar red — single vertical boundary line only", "coverage": "5%"},
+    "deepest":  {"hex": "#0C0C0C", "role": "ink black — letter strokes at maximum concentration", "coverage": "10%"}
+  },
+
+  "texture": {
+    "primary": "indigo dye texture — subtle vertical streaks from repeated dye dips, visible only where light catches the surface. Organic, handmade, not mechanical.",
+    "secondary": null
+  },
+
+  "light": {
+    "type": "cold ambient — underwater light",
+    "description": "flat cold light filtered through deep blue, as if underwater. No shadows. No warmth. Everything seen through meters of indigo. The cinnabar line catches one cold highlight.",
+    "no_shadow": true
+  },
+
+  "subject": {
+    "type": "abstract",
+    "description": "word SILENCE in ultra-bold condensed sans-serif, massive scale, perfectly centered. Letters rendered in ink-black (#0C0C0C) with iron-indigo (#264653) halos where dye seeps into the letter edges. Letters feel submerged — not floating on the surface but suspended at depth. One vertical cinnabar red line (#8A1820, 1px wide, full frame height) positioned just right of the word — a torii gate pillar marking the boundary between sound and silence.",
+    "edge_treatment": "indigo-seep — letter edges bleed slightly into surrounding blue, as if dye migrating outward"
+  },
+
+  "text_layer": {
+    "style": "ultra-bold condensed sans-serif, maximum mass",
+    "title": {
+      "content": "SILENCE",
+      "arrangement": "horizontal-single-row, tight letter-spacing",
+      "font": "ultra-bold condensed sans-serif, each letter a steel block submerged in indigo",
+      "size": "40% of frame height, 60% of frame width",
+      "color": "#0C0C0C core with #264653 indigo halo at edges",
+      "position": "center",
+      "direction": "horizontal"
+    },
+    "subtitle": null,
+    "seal": null,
+    "layout_notes": "one word. one red line. vast blue. nothing else."
+  },
+
+  "negative": [
+    "light or white background",
+    "warm colors, warm light",
+    "visible texture or grain on letters",
+    "multiple colors — only indigo blue, ink black, one red line",
+    "figurative illustration, narrative scene",
+    "anime, 3D render, plastic, oversaturated, neon",
+    "subtitle, additional text"
+  ],
+
+  "style_anchor": "Japanese ai-zome indigo dyeing, deep submerged silence, sundome held-back force, torii gate red boundary, underwater cold light, minimal Japanese poster"
+}

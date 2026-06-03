@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "style": "japanese-high-energy",
+    "input": "海风列车",
+    "spirit": "a train locked to its tracks running beside a sea it can never enter — the wind carries salt that corrodes the steel, the ocean presses dark blue against the frame, and the railway line between them is under compression from both sides. The chrysanthemum is the beauty of the sea wind, the sword is the track that dictates the train's fate. The poster captures the exact moment where the indigo pressure from the sea side begins to crack the railway line — freedom is one millimeter away but structurally impossible.",
+    "material_logic": "ai-zome (indigo dye) — deep indigo pressing against ink black",
+    "platform": "极简概念海报",
+    "ratio": "3:4",
+    "poster_type": "pure"
+  },
+
+  "composition": {
+    "layout": "The frame is divided by a vertical erosion boundary — the left half is deep ink black (#0C0C0C), the right half is extreme deep indigo (#1B3A4B), the color of fabric dyed in indigo 30+ times. The boundary between black and indigo is not a clean edge but a zone of slow侵蚀 — the indigo is pressing into the black, dissolving its border, like seawater eroding a sea wall. At this boundary, a single extremely thin horizontal line in cold steel-grey (#5B6B7D) crosses the full width of the frame — this is the railway track. Where the track passes through the erosion zone between black and indigo, it bends very slightly downward — compressed by the pressure from both sides. From this bend point, 2-3 hair-thin crack lines branch out in cold steel-grey, following the logic of stress fracture — the track is cracking under the pressure of two opposing forces. The four characters 海风列车 are arranged vertically in the right (indigo) zone, right of center, occupying the middle 50% of the frame height. They are bold, heavy, carrying structural weight — not floating but pressed into the indigo field like pillars under load.",
+    "negative_space": "there is no empty space in this frame — every area is under pressure. The black zone is sealed darkness, the indigo zone is accumulated depth pressing inward. Even the 'empty' areas are force fields — the black is the void of confinement, the indigo is the weight of 30 dye layers compressing everything they touch.",
+    "subject_position": "the track-line runs horizontally across the full width at the vertical center, bending downward where it crosses the black-indigo erosion boundary. The stress cracks radiate from this bend point.",
+    "text_zone": "vertical single column in the right (indigo) zone, positioned right of the erosion boundary, characters stacked top-to-bottom with slightly compressed spacing suggesting external pressure."
+  },
+
+  "palette": {
+    "ground": {
+      "hex": "#0C0C0C",
+      "role": "ink black — the sealed darkness of confinement, the left half of the frame where the train cannot reach the sea",
+      "coverage": "40%"
+    },
+    "primary": {
+      "hex": "#1B3A4B",
+      "role": "deep indigo — 30+ dye dips of accumulated blue pressure pressing against the black from the right. This is not a bright ocean blue — it is the deepest possible blue, almost black but definitively BLUE",
+      "coverage": "38%"
+    },
+    "accent": {
+      "hex": "#5B6B7D",
+      "role": "cold steel-grey — the track-line and stress cracks. Matte, non-luminous, the color of iron under sustained pressure",
+      "coverage": "10%"
+    },
+    "deepest": {
+      "hex": "#264653",
+      "role": "iron-indigo — the transition zone where black meets indigo, the erosion boundary where both colors dissolve into each other",
+      "coverage": "12%"
+    }
+  },
+
+  "texture": {
+    "primary": "indigo dye texture — subtle vertical streaks from repeated dye dips visible in the indigo zone, density increasing toward the erosion boundary where the dye layers are most concentrated. The streaks follow vertical gravity, as if the dye is still slowly settling. In the black zone: textureless — the sealed void of lacquer-smooth darkness.",
+    "secondary": "silk-screen grain — extremely fine halftone grain concentrated along the track-line and at the erosion boundary, density 6-10%, visible only where stress is highest."
+  },
+
+  "light": {
+    "type": "no light — underwater indigo ambient",
+    "description": "there is no light source. The indigo zone feels like being underwater in deep ocean — flat, cold, pressing from all sides. The black zone is the absence of even the concept of light — sealed, hermetic. The track-line and cracks are matte — they do not glow, do not reflect, do not shine. The only visual distinction comes from the contrast between indigo and black, not from illumination.",
+    "no_glow": "true",
+    "no_shadow": "true",
+    "no_volume_light": "true"
+  },
+
+  "subject": {
+    "type": "abstract",
+    "description": "A single horizontal track-line in cold steel-grey (#5B6B7D) crossing the full frame width at the vertical center. The line is extremely thin — barely 1-2 pixels of visual weight — but structurally decisive. Where it passes through the erosion boundary between black and indigo, the line bends downward by 2-3 degrees — compressed by the opposing pressures of sealed darkness and accumulated indigo depth. From this bend point, stress fractures branch out: (1) one primary crack extending upper-left into the black zone, approximately 20px length, following the angle of compression; (2) one secondary crack extending lower-right into the indigo zone, approximately 15px; (3) one micro-crack on the track-line itself, 8px, directly at the bend point. All cracks are cold steel-grey, matte, hair-thin — they follow structural stress logic, not random paths.",
+    "edge_treatment": "the track-line has razor-sharp edges in the pure black and pure indigo zones, but at the erosion boundary its edges soften and dissolve — as if the line itself is being consumed by the pressure from both sides.",
+    "crack_system": {
+      "origin": "the bend point on the track-line where black meets indigo — the exact point where confinement meets the weight of accumulated depth",
+      "primary_crack": "cold steel-grey #5B6B7D, matte, extending upper-left from the bend point into the black zone, approximately 20px, hair-thin, following the angle of compression — the track is cracking toward the void",
+      "secondary_crack": "cold steel-grey, extending lower-right into the indigo zone, approximately 15px — the indigo pressure is fracturing the track from the other side",
+      "sub_cracks_on_text": "one micro-crack (6px) on the character 风, originating from a stroke intersection — the wind is where the structure is weakest"
+    }
+  },
+
+  "text_layer": {
+    "style": "bold geometric sans-serif with structural load-bearing weight — strokes are thick and uncompromising, carrying the weight of the indigo field pressing against them",
+    "title": {
+      "content": "海风列车",
+      "arrangement": "vertical single column, 4 characters descending top-to-bottom",
+      "font": "bold geometric sans-serif — heavy, dense, each stroke a structural element bearing load. The characters are compressed vertically — spacing tighter than normal, as if the indigo field is squeezing them together from above and below. No calligraphic variation, no warmth — pure structural geometry.",
+      "size": "each character approximately 10% of frame height, the column occupies 15% of frame width",
+      "color": "#5B6B7D (cold steel-grey) for 海 and 风 — the characters closer to the erosion boundary, already affected by the pressure. #264653 (iron-indigo) for 列 and 车 — the characters deeper in the indigo zone, absorbing the surrounding color.",
+      "position": "right of center, in the indigo zone, positioned right of the erosion boundary. The column aligns with the track-line at its base — the last character 车 sits at the same level as the track.",
+      "direction": "vertical top-to-bottom",
+      "energy_gradient": {
+        "海": {"color": "#5B6B7D", "note": "cold steel-grey — the sea seen through steel, the word closest to the erosion boundary"},
+        "风": {"color": "#4A5E6A", "note": "steel-grey warming toward indigo — the wind carrying salt that corrodes. One micro-crack from a stroke intersection"},
+        "列": {"color": "#264653", "note": "iron-indigo — the train entering deeper into the blue pressure zone"},
+        "车": {"color": "#1B3A4B", "note": "deep indigo — the train almost dissolved into the sea-colored field, its identity merging with the indigo"}
+      }
+    },
+    "subtitle": {
+      "content": "塩の風が鉄を蝕む",
+      "font": "ultra-thin modern sans-serif, wide letter-spacing",
+      "size": "approximately 1/20 of title character height",
+      "color": "#264653",
+      "position": "lower-left corner, in the black zone, near the track-line's origin point"
+    },
+    "layout_notes": "The four characters descend through the indigo field like weight-bearing pillars — 海 in cold steel-grey (still structurally intact, closest to the boundary), 风 with its micro-crack (the wind is where the structure is weakest), 列 absorbing indigo, 车 almost dissolved into the deep blue. The vertical column is the train's spine — it stands upright in the indigo pressure, compressed but not yet collapsed. The track-line runs horizontally through the center of the frame at a completely different axis — the tension between the vertical text column and the horizontal track creates a structural cross, the point where the train's forward motion meets the sea's lateral pressure. The subtitle sits small in the black zone — 'salt wind corroding iron' — a whisper from the sealed darkness."
+  },
+
+  "negative": [
+    "any released energy — no explosions, no fire, no particles, no speed lines, no energy bursts",
+    "any red brighter than dark crimson #B03030 — no bright red, no scarlet, no vermilion",
+    "any recognizable train — no carriages, no windows, no locomotive, no railway imagery",
+    "any bright ocean blue, turquoise, or light blue — this indigo is the DEEPEST blue, almost black",
+    "any recognizable Japanese cultural symbols — no torii gates, no Mt. Fuji, no cherry blossoms, no ukiyo-e waves, no anime, no manga",
+    "pure white highlights or glowing elements — nothing in this frame emits light",
+    "warm light, dramatic lighting, sunlight",
+    "any figurative illustration, photography, or 3D rendering",
+    "grey background — the frame must be BLACK and DEEP INDIGO, never grey",
+    "floating undamaged text — the text must feel pressed and under structural load",
+    "cute, friendly, or nostalgic aesthetic",
+    "grainy texture across the entire frame — grain only at the erosion boundary and track-line"
+  ],
+
+  "style_anchor": "Japanese high-energy poster — deep ink-black sealed against 30-dip indigo pressure, a thin steel-grey track-line cracking under the compression between two force fields, vertical text column as load-bearing structure, hairline stress fractures at the boundary, silk-screen grain, contained dark energy on the verge of structural failure."
+}
